@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>CleanKampala Collector launcher icon</title>
+  <desc>Side-view mint garbage collection truck with recycle emblem and amber safety stripe on the CleanKampala forest-green badge.</desc>
+  <rect width="1024" height="1024" rx="220" fill="#1B4D3E"/>
+  <g id="truck">
+    <rect x="207" y="356" width="426" height="245" rx="34" fill="#E3EFE6"/>
+    <path d="M594 386h117c22 0 32 13 47 32l54 66v103H594z" fill="#E3EFE6"/>
+    <path d="M720 408h-6v62h68l-36-49z" fill="#123A2E"/>
+    <rect x="231" y="541" width="542" height="27" rx="9" fill="#FB8C00"/>
+    <circle cx="426.5" cy="462.5" r="67.5" fill="#43A047"/>
+    <g fill="#fff">
+      <path d="m409 414 21 0 9 16 10-6-7 25-25-2 9-6-8-14z"/>
+      <path d="m466 438 14 24-8 14 9 6-25 3-10-23 9 4 8-13z"/>
+      <path d="m421 484 18 0 8-14 8 6-11 20-26 0 0 10-18-16 18-16z"/>
+    </g>
+    <circle cx="367" cy="626" r="71" fill="#123A2E"/><circle cx="720" cy="626" r="71" fill="#123A2E"/>
+    <circle cx="367" cy="626" r="30" fill="#E3EFE6"/><circle cx="720" cy="626" r="30" fill="#E3EFE6"/>
+    <circle cx="367" cy="626" r="11" fill="#123A2E"/><circle cx="720" cy="626" r="11" fill="#123A2E"/>
+    <path d="M303 595a70 70 0 0 1 128-1M656 595a70 70 0 0 1 128-1" fill="none" stroke="#E3EFE6" stroke-width="14"/>
+  </g>
+</svg>
