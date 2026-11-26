@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Private environment settings
+.env
+.env.*
+!.env.example
+
+# Uploaded citizen photos
+uploads/
+
+# Testing and type-checking cache
+.pytest_cache/
+.mypy_cache/
